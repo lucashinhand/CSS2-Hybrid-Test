@@ -2,7 +2,7 @@
   "name": "css2_2",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://lucashahn.dev/CSS2-Hybrid-Test",
+  "homepage": "http://lucash-0.github.io/CSS2-Hybrid-Test", 
   "dependencies": {
     "@lucash-0/react-neuropsych-trails": "^0.1.26",
     "@lucash-0/react-stroop-trails-hybrid": "^0.1.11",
@@ -40,5 +40,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^3.1.0"
   }
 }
